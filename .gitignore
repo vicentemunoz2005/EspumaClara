@@ -1,0 +1,12 @@
+# compilacion
+target/
+out/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# sistema
+.DS_Store
+Thumbs.db
